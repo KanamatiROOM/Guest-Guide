@@ -1,6 +1,11 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>金町ROOM ゲストガイド</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;700;800&family=Cormorant+Garamond:wght@600;700&family=EB+Garamond:wght@400;500;700&family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +42,8 @@ html[lang=en] .title h1{font-family:var(--f-disp);letter-spacing:.02em}
 .title .sub{font-size:22px;font-weight:700;letter-spacing:.3em}
 html[lang=en] .title .sub{letter-spacing:.35em;text-transform:uppercase;font-size:18px}
 .red{background:var(--red);color:var(--on-red);padding:14px 18px}
+.warn{background:var(--red);color:var(--on-red);padding:16px 18px;text-align:center;font-weight:800;font-size:clamp(18px,4.8vw,22px);line-height:1.45;border:3px solid var(--fg)}.chg{display:block;background:var(--red);color:var(--on-red);font-weight:800;font-size:1.15em;line-height:1.45;text-align:center;padding:8px 14px;margin-top:6px}
+.warn b{display:block;font-size:clamp(24px,7vw,32px);line-height:1.3}
 .ink{background:var(--ink-bg);color:var(--on-ink);padding:14px 18px}
 .at{color:var(--red)}
 .card{border:1.5px solid var(--line);padding:12px 16px;min-width:0}
@@ -87,18 +94,18 @@ var L={
 ja:{lang:"ja",doc:"金町ROOM ゲストガイド",eb:"GUEST GUIDE",name:"金町ROOM",sub:"ご宿泊ガイド",
 intro:"ご利用ありがとうございます。<br>みなさまが気持ちよくお過ごしいただくために、このガイドをご覧ください。",
 photoAlt:["キッチンカウンター","二段ベッド","キッチン","和室"],
-emH:"緊急連絡先",emNote:"ご不明な点があれば、遠慮なくご連絡ください。対応言語は日本語のみです。英語をご希望の場合は、メッセージをお送りください。",
+emH:"緊急連絡先",emNote:"ご不明な点があれば、遠慮なくご連絡ください。",
 wifiH:"Wi-Fi",wifiNote:"どちらか1つに接続してください。",net:"ネットワーク名",pw:"パスワード",copy:"コピー",copied:"コピーしました",
 addrH:"住所・行き方",addr:"東京都葛饰区金町5丁目5-21".replace("葛饰","葛飾"),walk:"金町駅から徒歩7分（600m）",mapAlt:"金町駅から金町ROOMまでの徒歩ルート",
 rulesH:"ご利用のルール",rulesIntro:"みなさまが気持ちよくお使いいただくために、次のルールをお守りください。",
 rules:[["静かにお過ごしください","住宅街のため、<b>窓は閉めて</b>ご利用ください。大声で騒ぐ、音楽を大音量で流すなど、近隣のご迷惑になる行為はご遠慮ください。入口周辺でのたむろも迷惑になります。近隣から指摘があった場合は、利用を中止していただくことがあります。"],
 ["ゴミは分別して捨てる","下の「ゴミの分別」に従って捨ててください。<b>大型のゴミはお持ち帰り</b>ください。"],
-["建物内はすべて禁煙","喫煙が発覚した場合、清掃・対応費として <span class=big>20,000円</span> を請求します。","smoke"],
+["建物内はすべて禁煙","喫煙が発覚した場合、<span class=big>清掃費</span>を請求します。","smoke"],
 ["壊した・汚したときは、必ずご連絡を","備品や設備を破損・汚損した場合は、故意か過失かを問わず<b>必ずご連絡</b>ください。状況によっては、対応費と損害金を請求することがあります。"]],
-ruleWarn:"ルール違反が確認された場合は、利用を中止していただくことがあります。",
+ruleWarn:"ルール違反が確認された場合は、<b>利用を中止</b>していただくことがあります。",
 ngH:"これはNG",ngIntro:"利用規約の禁止事項のうち、特にご注意いただきたい行為です。",
 ngs:[["無断延長","ご予約の時間内に、入室から退出までを終えてください。"],["利用不可エリアへの入室","無断で入室した場合は、対応費を請求します。"],["火気の使用","キッチンでの調理以外の火気は禁止です。使用すると警報機が作動します。"],["公序良俗に反する行為","公序良俗に反する行為は禁止です。"]],
-over:["予約人数を超えての利用","予約人数を超えて利用していることが発覚した場合、追加料金を請求します。","1泊：10,000円 × 人数","対応費：20,000円","宿泊しなくても、施設に入室した時点で利用者とみなします。"],
+over:["予約人数を超えての利用","予約人数を超えて利用していることが発覚した場合、<span class=chg>超過した人数のお一人ごとに追加清掃費と宿泊費を請求いたします。</span>","1泊：10,000円 × 人数","対応費：20,000円","宿泊しなくても、施設に入室した時点で利用者とみなします。"],
 trashH:"ゴミの分別",trashWarnH:"宿泊時に出たゴミは、一般の集積場に捨てられません。",
 trashWarn:"「事業系一般廃棄物」として処理します。ゴミBOXがいっぱいになったら、<b>サイト内のメッセージ</b>でご連絡ください。受け取りに伺います。",
 sched:[["燃えるゴミ","毎週金曜日　17時まで"],["ペットボトル・缶・ビン","毎週火曜日　17時まで"]],schedPlace:"玄関前のゴミBOXに出してください",large:"大型のゴミはお持ち帰りください。",
@@ -116,18 +123,18 @@ helpH:"お困りのときは",th1:"ご利用ありがとうございました",t
 en:{lang:"en",doc:"Kanamachi ROOM Guest Guide",eb:"GUEST GUIDE",name:"Kanamachi ROOM",sub:"Guest Guide",
 intro:"Thank you for staying with us.<br>Please read this guide so that everyone can enjoy a pleasant stay.",
 photoAlt:["Kitchen counter","Bunk beds","Kitchen","Japanese-style room"],
-emH:"Emergency contact",emNote:"If you have any questions, please contact us. Support is available in Japanese only. If you need English, please send us a message.",
+emH:"Emergency contact",emNote:"If you have any questions, please contact us.",
 wifiH:"Wi-Fi",wifiNote:"Connect to either network.",net:"Network name",pw:"Password",copy:"Copy",copied:"Copied",
 addrH:"Address & Access",addr:"5-5-21 Kanamachi, Katsushika-ku, Tokyo",walk:"7 minutes' walk from Kanamachi Station (600 m)",mapAlt:"Walking route from Kanamachi Station to Kanamachi ROOM",
 rulesH:"Rules of Use",rulesIntro:"To keep the stay pleasant for everyone, please follow these rules.",
 rules:[["Keep it quiet","This is a residential area, so please <b>keep the windows closed</b>. Please refrain from shouting, playing loud music, or any other behavior that may disturb the neighbors. Hanging around the entrance also bothers local residents. If a neighbor complains, we may ask you to stop using the facility."],
 ["Sort your trash","Please dispose of trash following the “Sorting Your Trash” section below. <b>Please take large items with you.</b>"],
-["No smoking indoors","If smoking is discovered, a cleaning and handling fee of <span class=big>20,000 yen</span> will be charged.","smoke"],
+["No smoking indoors","If smoking is discovered, a <span class=big>cleaning fee</span> will be charged.","smoke"],
 ["Report any damage","If any equipment or facility is damaged or soiled, whether intentionally or accidentally, <b>please be sure to tell us</b>. Depending on the damage, repair costs and damages may be charged."]],
-ruleWarn:"If any use is found to violate these rules, your stay may be terminated.",
+ruleWarn:"If any use is found to violate these rules, <b>your stay may be terminated.</b>",
 ngH:"Prohibited Acts",ngIntro:"These are especially important among the prohibited acts listed in the Terms of Use.",
 ngs:[["Unauthorized extension","Please enter and leave within the time you reserved."],["Entering restricted areas","If you enter without permission, a response fee will be charged."],["Use of fire","Open flames are prohibited except for cooking in the kitchen. The alarm will sound if they are used."],["Acts against public order","Any act that violates public order and morals is prohibited."]],
-over:["More guests than reserved","If we find that more people are staying than reserved, an additional fee will be charged.","1 night: 10,000 yen × number of people","Response fee: 20,000 yen","You are considered a guest from the moment you enter the facility, even if you do not stay overnight."],
+over:["More guests than reserved","If we find that more people are staying than reserved, <span class=chg>an additional cleaning fee and accommodation fee will be charged for each extra person.</span>","1 night: 10,000 yen × number of people","Response fee: 20,000 yen","You are considered a guest from the moment you enter the facility, even if you do not stay overnight."],
 trashH:"Sorting Your Trash",trashWarnH:"Trash from overnight stays cannot be put out at the general collection point.",
 trashWarn:"It is handled as “business general waste.” When the trash BOX is full, please <b>send us a message on the booking site</b> and we will come to collect it.",
 sched:[["Combustible","Every Friday, by 5:00 PM"],["PET bottles, cans & glass bottles","Every Tuesday, by 5:00 PM"]],schedPlace:"Put it in the trash BOX in front of the entrance",large:"Please take large trash home with you.",
@@ -145,18 +152,18 @@ helpH:"Need Help?",th1:"Thank you very much for staying at Kanamachi ROOM.",th2:
 zh:{lang:"zh-Hans",doc:"金町ROOM 住宿指南",eb:"GUEST GUIDE",name:"金町ROOM",sub:"住宿指南",
 intro:"感谢您的入住。<br>为了让大家都住得舒适，请阅读本指南。",
 photoAlt:["厨房吧台","双层床","厨房","和室"],
-emH:"紧急联系电话",emNote:"如有不明之处，请随时联系我们。我们仅提供日语服务。如需英语服务，请给我们发送消息。",
+emH:"紧急联系电话",emNote:"如有不明之处，请随时联系我们。",
 wifiH:"Wi-Fi",wifiNote:"请连接以下任意一个网络。",net:"网络名称",pw:"密码",copy:"复制",copied:"已复制",
 addrH:"地址・交通",addr:"东京都葛饰区金町5丁目5-21",walk:"从金町站步行7分钟（600米）",mapAlt:"从金町站到金町ROOM的步行路线",
 rulesH:"使用规则",rulesIntro:"为了让大家都能舒适使用，请遵守以下规则。",
 rules:[["请保持安静","这里是住宅区，请<b>关好窗户</b>使用。请勿大声喧哗、大音量播放音乐等打扰邻居。在入口附近逗留也会造成困扰。如接到邻居投诉，我们可能会要求您停止使用。"],
 ["垃圾请分类丢弃","请按照下方「垃圾分类」的方法丢弃。<b>大件垃圾请自行带走。</b>"],
-["建筑内全面禁烟","如发现吸烟，将收取清洁・处理费 <span class=big>20,000日元</span>。","smoke"],
+["建筑内全面禁烟","如发现吸烟，将收取<span class=big>清洁费</span>。","smoke"],
 ["弄坏或弄脏时，请务必联系我们","无论是故意还是过失，如损坏或弄脏了设备，<b>请务必联系我们</b>。视情况，可能会收取处理费和赔偿金。"]],
-ruleWarn:"如确认违反规则，我们可能会要求您停止使用。",
+ruleWarn:"如确认违反规则，<b>我们可能会要求您停止使用。</b>",
 ngH:"禁止行为",ngIntro:"以下是使用条款禁止事项中，特别需要注意的行为。",
 ngs:[["擅自延长时间","请在预约时间内完成入住到退房。"],["进入禁止使用的区域","擅自进入的，将收取处理费。"],["使用明火","除厨房烹饪外，禁止使用明火。使用时警报器会响起。"],["违反公序良俗的行为","禁止一切违反公序良俗的行为。"]],
-over:["超过预约人数使用","如发现实际使用人数超过预约人数，将收取额外费用。","1晚：10,000日元 × 人数","处理费：20,000日元","即使不住宿，一旦进入设施，即视为使用者。"],
+over:["超过预约人数使用","如发现实际使用人数超过预约人数，<span class=chg>将对超出人数的每一位收取额外清洁费和住宿费。</span>","1晚：10,000日元 × 人数","处理费：20,000日元","即使不住宿，一旦进入设施，即视为使用者。"],
 trashH:"垃圾分类",trashWarnH:"住宿期间产生的垃圾，不能丢到一般垃圾收集点。",
 trashWarn:"我们将作为「事业类一般废弃物」处理。垃圾箱（BOX）装满后，请通过<b>网站内的消息</b>联系我们，我们会上门收取。",
 sched:[["可燃垃圾","每周五　17点前"],["塑料瓶・罐・玻璃瓶","每周二　17点前"]],schedPlace:"请放入玄关前的垃圾箱（BOX）",large:"大件垃圾请自行带走。",
@@ -179,11 +186,11 @@ var t=L[k],o=[],i;
 document.documentElement.lang=t.lang;document.title=t.doc;
 o.push('<div class="photos">'+PH[0].map(function(id,j){return '<img src="'+I+id+'.jpg" alt="'+t.photoAlt[j]+'">'}).join('')+'</div>');
 o.push('<div class="title"><div class="eb">'+t.eb+'</div><h1>'+t.name+'</h1><div class="sub">'+t.sub+'</div><p>'+t.intro+'</p></div>');
-o.push('<div class="red em"><div><div style="font-weight:800;letter-spacing:.1em">'+t.emH+'</div><div class="tel">03-6273-9301</div></div><p style="max-width:300px;font-size:14.5px;line-height:1.5">'+t.emNote+'</p></div>');
+o.push('<div class="red em"><div><div style="font-weight:800;letter-spacing:.1em">'+t.emH+'</div><div class="tel">050-5810-2161</div></div><p style="white-space:nowrap;font-size:clamp(11px,3.2vw,14.5px);line-height:1.5">'+t.emNote+'</p></div>');
 o.push('<section class="grid2" style="align-items:start"><div style="display:flex;flex-direction:column;gap:10px">'+h2(t.wifiH)+'<p>'+t.wifiNote+'</p>'+WIFI.map(function(w,j){return '<div class="card"><span class="tag">'+w[0]+'</span><div class="lab">'+t.net+'</div><div class="mono">'+w[1]+'</div><div class="lab">'+t.pw+'</div><div class="mono">'+w[2]+'</div><button type="button" class="copy" data-c="'+w[2]+'">'+t.copy+' '+t.pw+'</button></div>'}).join('')+'</div>'+
 '<div style="display:flex;flex-direction:column;gap:10px">'+h2(t.addrH)+'<p><b style="font-size:1.1em">'+t.addr+'</b></p><p><span class="red" style="display:inline-block;padding:1px 12px;font-weight:800">'+t.walk+'</span></p><img class="map" src="'+I+PH[1][0]+'.jpg" alt="'+t.mapAlt+'"></div></section>');
-o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.rulesH)+'<p>'+t.rulesIntro+'</p>'+t.rules.map(function(r,j){return '<div class="card rule"><span class="num">'+(j+1)+'</span><div><h3'+(r[2]?' class="at" style="font-size:clamp(24px,6.4vw,28px)"':'')+'>'+r[0]+'</h3><p>'+r[1]+'</p></div></div>'}).join('')+'<div class="red" style="text-align:center;font-weight:800">'+t.ruleWarn+'</div></section>');
-o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.ngH)+'<p>'+t.ngIntro+'</p><div class="grid2">'+t.ngs.map(function(n){return '<div class="card"><h3><span class="at">×</span> '+n[0]+'</h3><p>'+n[1]+'</p></div>'}).join('')+'</div><div class="card"><h3><span class="at">×</span> '+t.over[0]+'</h3><p>'+t.over[1]+'</p><div class="chips" style="margin:8px 0 6px"><span>'+t.over[2]+'</span><span>'+t.over[3]+'</span></div><p><b>'+t.over[4]+'</b></p></div></section>');
+o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.rulesH)+'<p>'+t.rulesIntro+'</p>'+t.rules.map(function(r,j){return '<div class="card rule"><span class="num">'+(j+1)+'</span><div><h3'+(r[2]?' class="at" style="font-size:clamp(24px,6.4vw,28px)"':'')+'>'+r[0]+'</h3><p>'+r[1]+'</p></div></div>'}).join('')+'<div class="warn">'+t.ruleWarn+'</div></section>');
+o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.ngH)+'<p>'+t.ngIntro+'</p><div class="grid2">'+t.ngs.map(function(n){return '<div class="card"><h3><span class="at">×</span> '+n[0]+'</h3><p>'+n[1]+'</p></div>'}).join('')+'</div><div class="card"><h3><span class="at">×</span> '+t.over[0]+'</h3><p style="margin:4px 0 8px">'+t.over[1]+'</p><p><b>'+t.over[4]+'</b></p></div></section>');
 o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.trashH+'　①〜⑤')+'<div class="red"><div style="font-weight:800;font-size:1.1em">'+t.trashWarnH+'</div><p style="margin-top:4px;font-size:.95em">'+t.trashWarn+'</p></div><div class="grid2">'+t.sched.map(function(s){return '<div class="card sched"><b>'+s[0]+'</b><div class="d">'+s[1]+'</div><div style="font-size:14px">'+t.schedPlace+'</div></div>'}).join('')+'</div><p style="text-align:center"><b>'+t.large+'</b></p>'+
 '<div class="card sp"><img src="'+I+PH[1][1]+'.jpg" alt="'+t.binAlt1+'"><div style="display:flex;flex-direction:column;gap:14px"><div class="sec"><h3><span class="num">①</span><span class="at">'+t.bin1+'</span></h3><ul>'+t.bin1L.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div><div class="sec"><h3><span class="num k">②</span>'+t.bin2+'</h3><ul>'+t.bin2L.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div></div></div>'+
 '<div class="card sp"><img src="'+I+PH[1][2]+'.jpg" alt="'+t.binAlt2+'"><div style="display:flex;flex-direction:column;gap:14px">'+['③','④','⑤'].map(function(c,j){return '<div class="sec"><h3><span class="num'+(j==1?' k':'')+'">'+c+'</span><span'+(j==1?'':' class="at"')+'>'+t.b3[j]+'</span></h3><p style="font-size:15px">'+t.rinse+'</p></div>'}).join('')+'<div class="ink"><b>'+t.bag[0]+'</b><br>'+t.bag[1]+'</div><div class="red">'+t.tue+'</div><p><b>'+t.large+'</b></p></div></div></section>');
@@ -191,7 +198,7 @@ o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.howH
 o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.foodH)+'<div class="grid2"><div class="card"><h3 class="at"><span>○</span> '+t.okH+'</h3>'+t.okL.map(function(x){return '<p style="margin-top:6px">'+x+'</p>'}).join('')+'</div><div class="card"><h3 class="at"><span>×</span> '+t.ngH2+'</h3>'+t.ngL.map(function(x){return '<p style="margin-top:6px">'+x+'</p>'}).join('')+'</div></div><div class="card"><p>'+t.food1+'</p><p style="margin-top:6px">'+t.food2+'</p></div></section>');
 o.push('<section style="display:flex;flex-direction:column;gap:12px">'+h2(t.noteH)+'<div class="grid3">'+t.notes.map(function(n){return '<div class="card"><h3>'+n[0]+'</h3><p style="margin-top:6px;font-size:.95em">'+n[1]+'</p></div>'}).join('')+'</div></section>');
 o.push('<section style="display:flex;flex-direction:column;gap:10px">'+h2(t.checkH)+t.checks.map(function(c){return '<div class="card rule"><span class="ck" aria-hidden="true"></span><div><p style="font-weight:800;font-size:1.2em;line-height:1.4">'+c[0]+'</p>'+(c[1]?'<p style="font-size:.95em">'+c[1]+'</p>':'')+'</div></div>'}).join('')+'</section>');
-o.push('<section style="display:flex;flex-direction:column;gap:10px">'+h2(t.helpH)+'<div class="card" style="text-align:center"><div>'+t.emH+'</div><div class="tel at">03-6273-9301</div></div></section>');
+o.push('<section style="display:flex;flex-direction:column;gap:10px">'+h2(t.helpH)+'<div class="card" style="text-align:center"><div>'+t.emH+'</div><div class="tel at">050-5810-2161</div></div></section>');
 o.push('<div class="ink thanks"><div class="t">'+t.th1+'</div><p style="margin-top:4px">'+t.th2+'</p></div>');
 document.getElementById('app').innerHTML=o.join('');
 }
@@ -216,3 +223,4 @@ setLang(start,false);
 </script>
 
 </body></html>
+</html>
